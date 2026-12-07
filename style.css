@@ -62,3 +62,92 @@ body::after {
     0% { opacity: 0.7; transform: scale(1); }
     100% { opacity: 1; transform: scale(1.1); }
 }
+/* ================= MAIN CONTAINER ================= */
+.login-container {
+    display: flex;
+    width: 100%;
+    max-width: 950px;
+    height: 550px;
+    background: var(--card-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-radius: 24px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= LEFT SIDE ================= */
+.login-left {
+    flex: 1;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-left::before {
+    content: '';
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -80px;
+    left: -80px;
+    animation: pulseShape 4s infinite alternate;
+}
+
+.login-left::after {
+    content: '';
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    bottom: -50px;
+    right: -50px;
+    animation: pulseShape 5s infinite alternate-reverse;
+}
+
+@keyframes pulseShape {
+    0% { transform: scale(1); opacity: 0.5; }
+    100% { transform: scale(1.2); opacity: 1; }
+}
+
+.brand-content {
+    position: relative;
+    z-index: 1;
+}
+
+.brand-icon {
+    font-size: 3.5rem;
+    margin-bottom: 25px;
+    color: #c7d2fe;
+}
+
+.brand-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    font-weight: 700;
+}
+
+.brand-content p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    color: #e0e7ff;
+}
