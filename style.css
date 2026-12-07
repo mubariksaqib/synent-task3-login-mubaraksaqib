@@ -296,3 +296,20 @@ body::after {
 .login-btn:hover::after {
     left: 100%;
 }
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 850px) {
+    .login-container {
+        flex-direction: column;
+        height: auto;
+        max-width: 500px;
+    }
+
+    .login-left {
+        padding: 40px 30px;
+        text-align: center;
+    }
+
+    .login-right {
+        padding: 40px 30px;
+    }
+}
